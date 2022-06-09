@@ -20,7 +20,7 @@ https://github.com/IBM/pandemic-management-system-on-AWS
 
 # DEMO
 
-[![](http://img.youtube.com/vi/[1PEh5TLr7m0](https://youtu.be/1PEh5TLr7m0)/0.jpg)](https://youtu.be/1PEh5TLr7m0)
+[![](http://img.youtube.com/vi/1PEh5TLr7m0/0.jpg)](https://youtu.be/1PEh5TLr7m0)
 
 # Summary
 
