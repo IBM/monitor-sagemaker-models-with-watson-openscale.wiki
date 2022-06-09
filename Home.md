@@ -61,7 +61,7 @@ After completing this Code Pattern, you will understand how to :
 
 # Instructions
 
-Find the detailed steps in the [README](https://github.com/IBM/pandemic-management-system-on-AWS/edit/main/README.md) file.
+Find the detailed steps in the [README](https://github.com/IBM/pandemic-management-system-on-AWS/blob/main/README.md) file.
 
 1. Upload the raw data into S3 Buckets
 2. Build multiple notebooks in SageMaker
