@@ -10,13 +10,17 @@ Build machine learning models on SageMaker, Run them in Cloud Pak for Data to ge
 
 # Author
 
-* [Sharath Kumar RK](https://developer.ibm.com/profiles/sharrkum)
+[Sharath Kumar RK](https://developer.ibm.com/profiles/sharrkum)
 
 # URLs
 
 ### Github repo
 
-* https://github.com/IBM/pandemic-management-system-on-AWS
+https://github.com/IBM/pandemic-management-system-on-AWS
+
+# DEMO
+
+TBU
 
 # Summary
 
@@ -36,7 +40,7 @@ After completing this Code Pattern, you will understand how to :
 * Build multiple predictive models using SageMaker and generate predictions
 * Download the models from SageMaker and Import them into Watson Studio
 * Run the notebooks in Watson Studio and generate predictions
-* Write the predicted results to S3 bucket
+* Write the predicted results to an S3 bucket
 * Monitor SageMaker models in Watson Open Scale
 
 ## Architecture Diagram
@@ -57,7 +61,7 @@ After completing this Code Pattern, you will understand how to :
 
 # Instructions
 
-> Find the detailed steps in the [README](https://github.com/IBM/pandemic-management-system-on-AWS/edit/main/README.md) file.
+Find the detailed steps in the [README](https://github.com/IBM/pandemic-management-system-on-AWS/edit/main/README.md) file.
 
 1. Upload the raw data into S3 Buckets
 2. Build multiple notebooks in SageMaker
