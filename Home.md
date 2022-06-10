@@ -28,7 +28,7 @@ In this Code Pattern, we will demonstrate how to build predictive models in Sage
 
 # Description
 
->Description yet to be added
+This Code Pattern covers how to do data processing, analysis, feature engineering, and generate datasets using code-based approaches that are ready to be ingested for Machine Learning. We ingest the processed data & build multiple models in SageMaker covering two use-cases and move those models into IBM Cloud Pak for Data to generate predictions, and deployments & set up the monitoring of scoring endpoints. This will be beneficial for Data Scientists, Developers, ML Engineers & more to see the end-to-end process of building, deploying & monitoring AI-based models across different cloud platforms. 
 
 The intent of this workshop is to educate users about the features of IBM Cloud Pak for Data running on AWS.
 
