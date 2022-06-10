@@ -16,7 +16,7 @@ Build machine learning models on SageMaker, Run them in Cloud Pak for Data to ge
 
 ### Github repo
 
-https://github.com/IBM/pandemic-management-system-on-AWS
+https://github.com/IBM/monitor-sagemaker-models-with-watson-openscale
 
 # DEMO
 
